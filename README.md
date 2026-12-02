@@ -4,7 +4,6 @@
 
 I'm passionate about DevOps, Cloud Computing, Infrastructure as Code, and automation. I enjoy learning new technologies and building practical projects to improve deployment workflows and infrastructure management.
 
-Currently strengthening my skills in Python for DevOps and building end-to-end DevOps projects.
 
 ---
 
